@@ -1,0 +1,6 @@
+{
+  "name": "F&B Huat Ah",
+  "description": "Commercial F&B retail space evaluation and investment intelligence platform for Singapore properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
